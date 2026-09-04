@@ -1,0 +1,29 @@
+/* Change font for everyone */ 
+* {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+/* Headlines styles */
+h1 {
+    font-size: 24px;
+    font-family: Arial, sans-serif;
+    position: center;
+}
+
+/* Divs */
+
+.name {
+    font-size: 30px;
+}
+
+.menu {
+    font-size: 24px;
+    position: center;
+}
+
+/* Paragraph */
+
+p {
+    font-size: 18px;
+    color: #333333;
+}
