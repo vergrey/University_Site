@@ -1,29 +1,54 @@
 /* Change font for everyone */ 
 * {
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    font-family:'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+body {
+    background-image: url(Texture/Background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 /* Headlines styles */
 h1 {
     font-size: 24px;
     font-family: Arial, sans-serif;
-    position: center;
+    display: grid;
+    place-items: center;
 }
 
 /* Divs */
 
 .name {
-    font-size: 30px;
+    font-size: 48px;
+    display: grid;
+    place-items: center;
 }
 
 .menu {
-    font-size: 24px;
-    position: center;
+    display: grid;
+    place-items: center;
+}
+
+.links {
+    place-items: center;
 }
 
 /* Paragraph */
 
 p {
     font-size: 18px;
-    color: #333333;
+    color: #ffffff;
+}
+
+aside {
+  width: 40%;
+  padding-left: 0.5rem;
+  margin-left: 0.5rem;
+  float: right;
+  color: #29627e;
 }
