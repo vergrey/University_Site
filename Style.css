@@ -17,7 +17,12 @@ body {
 h1 {
     font-size: 24px;
     font-family: Arial, sans-serif;
-    display: grid;
+    place-items: center;
+}
+
+h2 {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
     place-items: center;
 }
 
@@ -25,16 +30,10 @@ h1 {
 
 .name {
     font-size: 48px;
-    display: grid;
     place-items: center;
 }
 
 .menu {
-    display: grid;
-    place-items: center;
-}
-
-.links {
     place-items: center;
 }
 
@@ -43,12 +42,29 @@ h1 {
 p {
     font-size: 18px;
     color: #ffffff;
+    margin: 0 50px; 
+}
+
+p + h2 {
+    margin: 40px 0;
 }
 
 aside {
   width: 40%;
-  padding-left: 0.5rem;
-  margin-left: 0.5rem;
+  padding-left: 0.5px;
+  margin-left: 0.5px;
   float: right;
   color: #29627e;
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+    color: #ffb145;
+    place-items: center;
+}
+
+a:hover {
+    transform: scale(1.1);
 }
