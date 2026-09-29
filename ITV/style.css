@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    padding: 40px;
+
+    background: white;
+    color: black;
+
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    max-width: 800px;
+    margin: auto;
+}
+
+#title,
+#description,
+#button,
+#image-container {
+    opacity: 0;
+}
+
+.stage-html #title {
+    opacity: 1;
+}
+
+.stage-title-style #title {
+    font-size: 64px;
+
+    font-weight: 700;
+
+    letter-spacing: 5px;
+
+    color: black;
+
+    transition:
+        all 1s ease;
+}
+
+.stage-description #description {
+    opacity: 1;
+}
+
+.stage-description-style #description {
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+
+    color: #555;
+
+    transition:
+        all 1s ease;
+}
+
+.stage-button #button {
+    opacity: 1;
+}
+
+.stage-button-style #button {
+    margin-top: 30px;
+
+    padding: 15px 30px;
+
+    border: 2px solid black;
+
+    background: black;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        all 1s ease;
+}
+
+.stage-image #image-container {
+    opacity: 1;
+
+    margin-top: 50px;
+}
+
+.stage-image-style #image-container {
+    transform: scale(1);
+
+    transition:
+        all 1s ease;
+}
+
+#image-container img {
+    width: 100%;
+
+    display: block;
+}
