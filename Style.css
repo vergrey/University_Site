@@ -109,10 +109,10 @@ a:hover {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-#image_console {
-    float: right;
+#image_left {
+    flex: left;
 }
 
-#image_console2 {
-    float: left;
+#image_right {
+    float: right;
 }
