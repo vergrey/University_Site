@@ -2,56 +2,70 @@
 <html lang="en">
         <head>
             <meta charset="UTF-8">
-            <link rel="stylesheet" href="Style.css">
+            <link rel="stylesheet" href="Styles/Main_Style.css">
             <title>Untitled</title>
         </head>
     <body>
         <!--Upper menu-->
             <div class="menu">
                 <a href="About.html">
-                    <img src="Texture/Logo.png" alt="N0THING_BUT_GAM3S", width=1500px>
+                    <img src="Texture/Logo.png" alt="N0THING_BUT_GAM3S", width=1200px>
                 </a>
-                    <br><a href="Content.html">Д. НОВОСТИ</a>
-                    <br><a href="Content.html">>ССЫЛКИ</a>
-                    <br><a href="Content.html">О НАС</a>
+                <div class="button">
+                    <a href="Other_News.html">Д. НОВОСТИ</a>
+                    <a href="Links.html">>ССЫЛКИ</a>
+                    <a href="About.html">О НАС</a>
+                </div>
             </div>
+
+        <!-- Important new-->    
             <article>
                 <h2>DUNGEONS II</h2>
 
                     <p>Minecraft Dungeons II уже вышла
 
                     Новая кооперативная игра во вселенной Minecraft добралась до релиза 29 сентября. Игроков ждут подземелья, совместное прохождение и новые приключения в знакомой кубической вселенной.</p>
+                    <p class="read_more">Читать далее</p>
             </article>
-
+        
+        <!-- Actual news-->
         <h2>АКТУАЛЬНЫЕ НОВОСТИ</h2>
-            <section>
+        <div class="card-container">
+            <section class="card card--feature">
                 <h3>THE SIFT</h3>
-                <p>Mojang представила The Sift — первое новое измерение Minecraft за 14 лет. Новая локация связана с Minecraft Dungeons II и должна появиться также в основной версии Minecraft.</p>
-                    <div id="image_left"><img src="Texture/Console.jpg" alt="Old Console" title="NES (It's Nintendo, of course)"></div>
+                <p class="card-content">Mojang представила The Sift — первое новое измерение Minecraft за 14 лет. Новая локация связана с Minecraft Dungeons II и должна появиться также в основной версии Minecraft.</p>
+                    <div class="card-image"><img src="Texture/NewsImages/Console.jpg" alt="Old Console" title="NES (It's Nintendo, of course)"></div>
+                    <p class="read_more">Читать далее</p>
             </section>
 
-            <section>
-                <h3>ВЕДЬМАК</h3>
-                <p>Обновлённая версия The Witcher 3: Wild Hunt стала доступна на Xbox Series X|S. Знаменитая RPG возвращается к игрокам уже в очередном техническом переиздании.</p>
-                    <div id="image_left"><img src="Texture/Console.jpg" alt="Old Console" title="NES (It's Nintendo, of course)"></div>
-            </section>
-
-            <section>
+            <section class="card">
                 <h3>GOW</h3>
-                <p>Sony открыла предварительные заказы на новую игру God of War: Laufey. Релиз на PlayStation 5 запланирован на 16 февраля 2027 года, а разработчики уже показывают новые материалы с боевой системой.</p>
+                <p class="card-content">Sony открыла предварительные заказы на новую игру God of War: Laufey. Релиз на PlayStation 5 запланирован на 16 февраля 2027 года, а разработчики уже показывают новые материалы с боевой системой.</p>
+                <p class="read_more">Читать далее</p>
+            </section>
+            
+            <section class="card card--feature">
+                <h3>ВЕДЬМАК</h3>
+                <p class="card-content">Обновлённая версия The Witcher 3: Wild Hunt стала доступна на Xbox Series X|S. Знаменитая RPG возвращается к игрокам уже в очередном техническом переиздании.</p>
+                    <div class="card-image"><img src="Texture/NewsImages/Console2.jpg" alt="Old Console" title="NES (It's Nintendo, of course)"></div>
+                    <p class="read_more">Читать далее</p>
             </section>
 
-            <section>
+
+
+            <section class="card">
                 <h3>SHOW</h3>
-                <p>На Tokyo Game Show 2026 показали новый трейлер сюжетной кампании Call of Duty: Modern Warfare 4. Игра должна выйти 23 октября 2026 года.</p>
+                <p class="card-content">На Tokyo Game Show 2026 показали новый трейлер сюжетной кампании Call of Duty: Modern Warfare 4. Игра должна выйти 23 октября 2026 года.</p>
+                <p class="read_more">Читать далее</p>
             </section>
+        </div>
     </body>
     <footer>
-        <p><br>All Rights Reserved 
-            <br>Все права защищены
-            <br>&copy;</p> 
-        <p><br>Хотите писать статьи?
-            <br>Пишите на почту:
+        <p>All Rights Reserved 
+            <br>Все права защищены</p>
+        <p style="font-size: 48px;">&copy;</p> 
+        <p>Хотите писать статьи?
+            Пишите на почту:
             <br>example@gmail.com</time></p>
     </footer>
 </html>
