@@ -44,10 +44,8 @@ article .read_more {
     background: #D9D9D9;
     padding: 10px 20px;
     border-radius: 22px;
-    grid-column: 2;
     margin-top: auto;
-    justify-self: end;
-    align-self: end;
+    align-self: flex-end;
     color: #0a0a0a;
     font-weight: 600;
     font-size: 18px;
@@ -65,7 +63,7 @@ h2 {
     font-size: 64px;
     font-family: Arial, sans-serif;
     text-align: center;
-    color: red;
+    color: #E63946;
 }
 
 h3 {
@@ -128,8 +126,12 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background: #D9D9D9;
+    background: #2e2e2e;
     padding: 20px;
+}
+
+footer p {
+    color: #FFFFFF;
 }
 
 /* Links */
@@ -158,8 +160,15 @@ a:hover {
     flex-grow: 1;
     flex-shrink: 1;
     flex-basis: 37%;
-    min-width: 260px;
     box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:has(.card-image) {
+    position: relative;
+    padding-left: 429px;
+    min-height: 360px;
 }
 
 .card--feature {
@@ -169,10 +178,9 @@ a:hover {
 }
 
 .card h3 {
-    grid-column: 2;
     margin: 0;
     color: #ffffff;
-    text-align: left;
+    text-align: center;
     font-size: 36px;
     line-height: 1.2;
 }
@@ -182,15 +190,19 @@ a:hover {
 }
 
 .card .card-content {
-    grid-column: 2;
     color: #edf1f5;
     margin: 0;
     line-height: 1.6;
     font-size: 18px;
-    align-self: start;
+    align-self: stretch;
+    text-align: left;
 }
 
 .card-image {
+    position: absolute;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
     overflow: hidden;
     border-radius: 12px;
     margin: 0;
@@ -199,7 +211,7 @@ a:hover {
 .card-image img {
     display: block;
     width: 380px;
-    height: 448px;
+    height: 312px;
     min-height: 220px;
     object-fit: cover;
 }
